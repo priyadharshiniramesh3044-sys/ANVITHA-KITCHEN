@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anvitha Kitchens</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+/*top section*/
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:70px;
+}
+/*search box*/
+.search-box{
+    display:flex;
+    align-items:center;
+    border:1px solid #ccc;
+    border-radius:8px;
+    padding: 0 12px;
+    overflow:hidden;
+    background-color:#ffeaea;
+}
+
+.search-box select,.search-box input{
+    height: 69px;
+    width: 200px;
+    background: transparent;
+     border:none;
+    outline:none;
+}
+
+.search-box input{
+    
+     width:320px;
+}
+.divider{
+    
+    width:1px;
+    height:40px;
+    background:#ccc;
+    margin: 0 10px;
+}
+
+.search-icon{
+    font-size:18px;
+    color:#666;
+    margin-left:8px;
+}
+.location-icon{
+    color:#ff4d4d;
+    font-size:18px;
+    margin-right:8px;
+}
+/*account*/
+.account{
+    display:flex;
+    gap:20px;
+}
+
+.account a{
+    text-decoration:none;
+    color:black;
+    font-size:18px;
+}
+.dot{
+    font-size:20px;
+    color:#888;
+}
+/*menu*/  
+.menu{
+    display:flex;
+   gap: 100px;
+    margin-top:30px;
+}
+
+.item{
+    display: flex;
+    align-items:center;
+    gap: 10px;
+}
+
+.item img{
+    width:60px;
+    height:60px;
+    background: #ffeaff;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.item p{
+    font-size:18px;
+    font-weight:bold;
+}
+.collections{
+    margin-top:60px;
+}
+
+.collections h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.collections p{
+    color:#555;
+    margin-bottom:25px;
+}
+.cards{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    background:#FFEAEA;
+     width: 1435px;
+    padding:25px;
+    border-radius:5px;
+    margin-top:20px;
+    justify-content: space-between;
+}
+.card{
+    width:250px;
+    height:320px;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    cursor:pointer;
+}
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+.overlay{
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    padding:15px;
+    background:linear-gradient(transparent,rgba(0,0,0,0.8));
+    color:white;
+}
+.overlay h3{
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    transition:0.4s;
+}
+.border{
+     
+    color:#00000099;
+    font-weight: 800;
+     background-color:white;
+    margin-top: 10px;
+    padding: 9px;
+    border-radius:3px ;
+    font-size: 90%;
+    width: 140px;
+}
+.borders{
+    list-style-type: none;
+    display: flex;
+    width: 120px;
+    gap: 35px;
+}
+.img-1 img{
+    margin-left: 5%;
+    width: 89%;
+   
+}
+.restaurants{
+    display:flex;
+    flex-wrap:wrap;
+    gap:65px;
+    margin-left: 10px;
+    box-sizing: border-box;
+}
+.restaurant-card{
+    width:30%;
+    padding: 20px;
+    border:  solid 1px black;
+    border-radius:12px;
+    overflow:hidden;
+    background:#fff;
+    transition:0.3s;
+    margin-top: 35px;
+    margin-top: -10px;
+}
+
+.restaurant-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+.restaurant-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.details{
+    padding:12px;
+}
+
+.title-row,
+.info-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.rating{
+    background:#7D3C98;
+    color:white;
+    padding:4px 8px;
+    border-radius:5px;
+    font-size:14px;
+}
+
+.open{
+    color:red;
+}
+.back-ground img{
+     border: solid black;
+     width: 1385px;
+     height: 500px;
+     margin-top: 29px;
+}
+.back-ground p{
+    font-size: 20px;
+}
+.button{
+     margin-left: 595px;
+     margin-top: 30px;
+}
+.vector{
+    background-color: pink;
+    color: #33333a;
+    padding: 5px;
+    border-radius:7px ;
+    margin-bottom: 10px;
+    font-size: 19px;
+    width: 150px;
+}
+.footer-1{
+     background-color: #ffeaff;
+     width: auto;
+    display: grid;
+    font-size: 20px;
+    grid-template-columns: 1.2fr 1.3fr 1.2fr 1.3fr 1.5fr;
+    padding: 40px 11%;
+    gap: 55px;
+    border-bottom: 1px solid #33333a;
+    margin-top: 50px;
+    margin: 0px;
+    
+}
+.footer-1 h2{
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+}
+.footer-1 h4{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+.footer-1 p{
+    color: rgb(14, 1, 1);
+}
+.social {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    margin-top: 5px;
+}
+.button-2{
+    gap: 20px;
+    
+}
+.hii{
+     background-color:#ffeaff;
+    color: #33333a;
+    padding: 5px;
+    border-radius:7px ;
+    font-size: 14px;
+    width: 100px;
+   
+}
+.button-2 h4{
+    font-size: 25px;
+    margin-top: 15px;
+}
+.social a{
+    color: red;
+    margin-top: 30px;
+    font-size:25px;
+}
+.store img{
+    margin-top: 7px;
+    border-radius: 5px;
+    transition: 0.3s;
+    height: 65px;
+}
+.store img:hover{
+    transform:translateY(-5px); ;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top">
+
+        <div class="logo">
+            <img src="./Screenshot 2026-07-31 011944.png">
+            <h2><b>Anvitha Kitchens</b></h2>
+        </div>
+
+        <div class="search-box">
+          <i class="fa-solid fa-location-dot location-icon"></i> 
+            <select>
+                <option>Location</option>
+             </select>
+           <div class="divider"></div>           
+            <input type="text" placeholder="Search for dining">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        </div> 
+
+        <div class="account">
+            <span class="dot">•</span>
+            <a href="#"><b>Log In</b></a>
+             <span class="dot">•</span>
+            <a href="#"><b>Sign Up </b></a>
+        </div>
+
+    </div>
+
+    <div class="menu">
+
+        <div class="item">
+          <a href="#navigate"><img src="./498664a685b043d4bd281115cc8c607a860cbfad.png"></a>
+            <p>Dining Out</p>
+        </div>
+
+        <div class="item">
+            <img src="./14c1557e119ff8a612cc3e12434fea84f9b68be8.png">
+            <p>Delivery</p>
+        </div>
+
+        <div class="item">
+            <img src="./6b2a9fb2274b66db8c77719570e1a504970cab9c.png">
+            <p>Night Dream</p>
+        </div>
+
+    </div>
+   
+    <div class="collections">
+
+    <h1>Collections</h1>
+
+    <p>
+        Explore curated lists of top restaurants, cafes, pubs, and bars in
+        Anvitha Kitchens, based on trends
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="./best butter chicken.png" alt="">
+            <div class="overlay">
+                <h3>Best Butter Chicken Spots</h3>
+                
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./best bar.png" alt="">
+            <div class="overlay">
+                <h3>Best Pubs & Bars</h3>
+                
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./best butter chicken.png" alt="">
+            <div class="overlay">
+                <h3>Best Butter Chicken Spots</h3>
+                
+            </div>
+        </div>
+
+
+        <div class="card">
+            <img src="./Must Visits in Jalandhar.png" alt="">
+            <div class="overlay">
+                <h3>Must Visits in Jalandhar</h3>
+               
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./local favorites.png" alt="">
+            <div class="overlay">
+                <h3>Local Favourites</h3>
+                
+            </div>
+        </div>
+
+     </div>
+  </div>
+
+<nav>
+    <ul class="borders" >
+        <li> <button class="border">Filters</button></li> 
+        <li><button class="border">Offers</button></li>
+        <li><button class="border">Rating:  4.5+</button></li>
+        <li><button class="border">Pet Friendly</button></li>
+        <li><button class="border">OutdoorSeating</button></li>
+        <li><button class="border">ServesAlcohol</button></li>
+        <li><button class="border">Open Now</button></li>
+    </ul>
+</nav>
+<div class="img-1">
+    <img src="./Screenshot 2026-10-15 024818.png">
+
+</div>
+
+
+ <div class="restaurants" id="navigate">
+
+    <div class="restaurant-card">
+
+        <img src="./arbar.png.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>Arbor Brewing Company</h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1800 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 43 Minutes</p>
+                <span>82.1 km</span>
+            </div>
+
+        </div>
+
+    </div>
+
+   
+
+    <div class="restaurant-card">
+
+        <img src="./yoga professor.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>Yoga Professor</h3>
+                <span class="rating">⭐ 4.2</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1800 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 33 Minutes</p>
+                <span>37.1  km</span>
+            </div>
+
+        </div>
+
+    </div>
+  
+    <div class="restaurant-card">
+
+        <img src="./Cool Beans.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>cool beans</h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1800 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 43 Minutes</p>
+                <span>2.1 km</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="restaurant-card">
+
+        <img src="./party reflex.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>Party reflex</h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1200 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 39 Minutes</p>
+                <span>71 km</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="restaurant-card">
+
+        <img src="./paragon.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>spa Paragon</h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1800 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 12 Minutes</p>
+                <span>2.1 km</span>
+            </div>
+
+        </div>
+
+    </div>
+
+ <div class="restaurant-card">
+
+        <img src="./party reflex.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>Party reflex</h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1200 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 39 Minutes</p>
+                <span>71 km</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="restaurant-card">
+
+        <img src="./arbar.png.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>Arbar brewing company </h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1800 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 12 Minutes</p>
+                <span>2.1 km</span>
+            </div>
+
+        </div>
+
+    </div>
+<div class="restaurant-card">
+
+        <img src="./party reflex.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>Party reflex</h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1200 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 39 Minutes</p>
+                <span>71 km</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="restaurant-card">
+
+        <img src="./Cool Beans.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>cool beans</h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1800 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 43 Minutes</p>
+                <span>2.1 km</span>
+            </div>
+
+        </div>
+
+    </div>
+     <div class="restaurant-card">
+
+        <img src="./yoga professor.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>Yoga Professor</h3>
+                <span class="rating">⭐ 4.2</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1800 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 33 Minutes</p>
+                <span>37.1  km</span>
+            </div>
+
+        </div>
+
+    </div>
+     <div class="restaurant-card">
+
+        <img src="./paragon.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>spa Paragon</h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1800 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 12 Minutes</p>
+                <span>2.1 km</span>
+            </div>
+
+        </div>
+
+    </div>
+
+     <div class="restaurant-card">
+
+        <img src="./arbar.png.png" alt="">
+
+        <div class="details">
+
+            <div class="title-row">
+                <h3>Arbor Brewing Company</h3>
+                <span class="rating">⭐ 4.3</span>
+            </div>
+            <div class="info-row">
+                <p>MG Road, Bangalore</p>
+                <span>₹1800 for two</span>
+            </div>
+          <div class="info-row">
+                <p class="open">Open on 43 Minutes</p>
+                <span>82.1 km</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="back-ground">
+      <img src="./207d7ceb0b18461f451cf40dc1ec02de2f317b17 (1).png">
+      <p>This contemporary dining room brings together the warmth of natural wood and the charm of deep blue seating, creating a<br> cosy and stylish space.The centrepiece is a solid wooden dining table with a rich grain that adds texture and depth.<br> Surrounding it are plush blue velvet chairs that offer a bold contrast, making the dining area stand out with elegance. The<br> pendant lights above the table give off a soft, warm glow, enhancing the inviting atmosphere. Large windows allow natural light<br> to flood the room, highlighting the wooden flooring and greenery that adds a touch of freshness. This dining room design is<br> perfect for anyone who loves a mix of modern and natural elements, offering comfort and a striking visual appeal</p>
+</div>
+ <div class="button">
+      <a href="page2.html"><button class="vector"> Next Page -> </button></a>
+    </div> 
+</div>
+<footer class="footer-1">
+ <div class="footer-box company-1">
+        <h2>Anvitha Kitchens</h2>
+
+        <br>
+        <h4>About Anvitha Kitchens</h4>
+        <br>
+        <p>
+            Who We Are<br>
+            blog<br>
+            Work With Us<br>
+            Investor Relations<br>
+            Report Fraud<br>
+            Press Kit<br>
+            contact us
+        </p>
+    </div>
+    <div class="footer-box company-1">
+        <h4>Zomaverse</h4>
+         <br>
+        <p>
+About Anvitha Kitchens<br>
+Blinkit<br>
+District<br>
+Feeding India<br>
+Hyperpure<br>
+Anvitha Live<br>
+Anvithaland<br>
+Weather Union
+
+        </p>
+    </div>
+    <div class="footer-box company-1">
+         <h4>For Restaurants</h4>
+         <br>
+         <p>
+            Partner With Us<br>
+            Website For You
+         </p>
+    </div>
+    <div class="footer-box company-1">
+        <h4>Learn More</h4>
+        <br>
+        <p>
+            Privacy<br>
+            Security<br>
+            Terms
+        </p>
+
+    </div>
+    <div class="button-2">
+       
+    <select class="hii">
+       
+        <option>IN India</option>
+        
+    </select>
+        <select class="hii">
+         
+            <option>🌐 English</option>
+         
+        </select>
+        
+        <h4>SOCIAL LINKS</h4>
+       <div class="social">
+    <a href="#" >
+        <i class="fa-brands fa-youtube"></i>
+    </a>
+
+    <a href="#" >
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="#" >
+        <i class="fa-brands fa-telegram"></i>
+    </a>
+
+    <a href="#" >
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>  
+        
+    <a href="#">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+ </div>
+     <div class="store">
+      <img src="./Screenshot 2026-10-15 023707.png" >
+        <img src="./Screenshot 2026-10-15 023728.png">
+    </div>
+    </div>
+   
+
+</footer>
+
+</body>
+</html>

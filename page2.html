@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anvitha Kitchens</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:Arial, sans-serif;
+}
+
+.footer{
+    width: 100%;
+    margin: 0;
+    padding-right: 60px;
+    padding-left: 60px;
+    box-sizing: border-box;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+/*top section*/
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:70px;
+}
+/*search box*/
+.search-box{
+    display:flex;
+    align-items:center;
+    border:1px solid #ccc;
+    border-radius:8px;
+    padding: 0 12px;
+    overflow:hidden;
+    background-color:#ffeaea;
+}
+
+.search-box select,.search-box input{
+    height: 69px;
+    width: 200px;
+    background: transparent;
+     border:none;
+    outline:none;
+}
+
+.search-box input{
+    
+     width:320px;
+}
+.divider{
+    
+    width:1px;
+    height:40px;
+    background:#ccc;
+    margin: 0 10px;
+}
+
+.search-icon{
+    font-size:18px;
+    color:#666;
+    margin-left:8px;
+}
+.location-icon{
+    color:#ff4d4d;
+    font-size:18px;
+    margin-right:8px;
+}
+/*account*/
+.account{
+    display:flex;
+    gap:20px;
+}
+
+.account a{
+    text-decoration:none;
+    color:black;
+    font-size:18px;
+}
+.dot{
+    font-size:20px;
+    color:#888;
+}
+/*menu*/  
+.menu{
+    display:flex;
+   gap: 100px;
+    margin-top:30px;
+}
+
+.item{
+    display: flex;
+    align-items:center;
+    gap: 10px;
+}
+
+.item img{
+    width:60px;
+    height:60px;
+    background: #ffeaff;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.item p{
+    font-size:18px;
+    font-weight:bold;
+}
+
+
+.food-delivery {
+    width: 100%;
+    min-height: 615px;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    padding: 40px 60px;
+    box-sizing: border-box;
+    background: white;
+}
+
+.food-image {
+    position: relative;
+    z-index: 2;
+}
+.food-content {
+    width: 55%;
+    position: relative;
+    z-index: 2;
+}
+
+.food-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.food-heading h1 {
+    margin: 0;
+    font-size: 70px;
+    color: red;
+    font-weight: 800;
+}
+
+.food-heading h2 {
+    margin: 5px 0 0;
+    font-size: 20px;
+    font-weight: 9000;
+    line-height: 1.5;
+    color: black;
+}
+
+.description {
+    width: 1400px;
+    margin-top: 35px;
+    font-size: 25px;
+    line-height: 1.6;
+}
+
+.buttons {
+    display: flex;
+    gap: 55px;
+    margin-top: 28px;
+    margin-left: 80px;
+}
+
+.order-btn,
+.details-btn {
+    border: none;
+    border-radius: 15px;
+    padding: 8px 14px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.order-btn {
+    background-color: #9b8585;
+    color: white;
+}
+
+.details-btn {
+    background-color: #f0d0d0;
+    color: white;
+}
+
+.food-text {
+    width: 1400px;
+    margin-top: 95px;
+    font-size: 25px;
+    line-height: 1.4;
+    font-weight: bold;
+}
+
+.combo {
+    margin-top: 25px;
+    font-size: 25px;
+    line-height: 1.25;
+}
+.combo img{
+
+    width: 45%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    transform: translateY(-120px);
+    margin-left: 135%;
+}
+
+
+.food-image {
+    width: 45%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.food-image img {
+    width: 320px;
+    height: 320px;
+    object-fit: contain;
+    margin-top: -25px;
+}
+.restaurants {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px 22px;
+    padding: 15px 10px;
+    margin: 0;
+    box-sizing: border-box;
+
+   
+}
+
+.restaurant-card {
+    width: 314px;
+    height: 200px;
+    padding: 0;
+    border: 1px solid #777;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    box-sizing: border-box;
+     
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 100px;
+    padding: 2px;
+    object-fit: cover;
+    display: block;
+}
+
+.details {
+    padding: 5px 8px;
+}
+
+.title-row,
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3px;
+}
+
+.title-row h3 {
+    font-size: 11px;
+    line-height: 1.1;
+    margin: 0;
+    max-width: 115px;
+}
+
+.info-row p,
+.info-row span {
+    font-size: 9px;
+    margin: 0;
+}
+
+.rating {
+    background: #7d3c5c;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-size: 9px;
+}
+
+.card-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.order-btn-card,
+.cart-btn-card {
+    border: none;
+    color: white;
+    font-size: 9px;
+    font-weight: bold;
+    padding: 4px 9px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.order-btn-card {
+    background: #4285e8;
+}
+
+.cart-btn-card {
+    background: #d9534f;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.offer-card {
+    width: 96%;
+    margin: 30px auto;
+    border: 3px solid #0d0e0f;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+}
+.offer-image {
+    width: 100%;
+    height: auto;
+}
+
+.offer-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.offer-buttons {
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.order-now,
+.add-cart {
+    border: none;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.order-now {
+    background-color: #4285e8;
+}
+
+.add-cart {
+    background-color: #d9534f;
+}
+.button{
+     margin-left: 595px;
+     margin-top: 30px;
+}
+.vector{
+    background-color: pink;
+    color: #33333a;
+    padding: 5px;
+    border-radius:7px ;
+    margin-bottom: 10px;
+    font-size: 19px;
+    width: 150px;
+}
+.footer-1{
+     background-color: #ffeaff;
+     width: auto;
+    display: grid;
+    font-size: 20px;
+    grid-template-columns: 1.2fr 1.3fr 1.2fr 1.3fr 1.5fr;
+    padding: 40px 11%;
+    gap: 55px;
+    border-bottom: 1px solid #33333a;
+    margin-top: 50px;
+    margin: 0px;
+    
+}
+.footer-1 h2{
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+}
+.footer-1 h4{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+.footer-1 p{
+    color: rgb(14, 1, 1);
+}
+.social {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    margin-top: 5px;
+}
+.button-2{
+    gap: 20px;
+    
+}
+.hii{
+     background-color:#ffeaff;
+    color: #33333a;
+    padding: 5px;
+    border-radius:7px ;
+    font-size: 14px;
+    width: 100px;
+   
+}
+.button-2 h4{
+    font-size: 25px;
+    margin-top: 15px;
+}
+.social a{
+    color: red;
+    margin-top: 30px;
+    font-size:25px;
+}
+.store img{
+    margin-top: 7px;
+    border-radius: 5px;
+    transition: 0.3s;
+    height: 65px;
+}
+.store img:hover{
+    transform:translateY(-5px); ;
+}
+</style>
+</head>
+<body>
+    <div class="container">
+    <div class="top">
+
+        <div class="logo">
+            <img src="./Screenshot 2026-07-31 011944.png">
+            <h2><b>Anvitha Kitchens</b></h2>
+        </div>
+
+        <div class="search-box">
+          <i class="fa-solid fa-location-dot location-icon"></i> 
+            <select>
+                <option>Location</option>
+             </select>
+           <div class="divider"></div>           
+            <input type="text" placeholder="Search for dining">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        </div> 
+
+        <div class="account">
+            <span class="dot">•</span>
+            <a href="#"><b>Log In</b></a>
+             <span class="dot">•</span>
+            <a href="#"><b>Sign Up </b></a>
+        </div>
+
+    </div>
+
+    <div class="menu">
+
+        <div class="item">
+            <img src="./498664a685b043d4bd281115cc8c607a860cbfad.png">
+            <p>Dining Out</p>
+        </div>
+
+        <div class="item">
+            <img src="./14c1557e119ff8a612cc3e12434fea84f9b68be8.png">
+            <p>Delivery</p>
+        </div>
+
+        <div class="item">
+            <img src="./6b2a9fb2274b66db8c77719570e1a504970cab9c.png">
+            <p>Night Dream</p>
+        </div>
+        </div>
+
+        <!-- Food Delivery Section -->
+<section class="food-delivery">
+
+    <div class="food-content">
+
+        <div class="food-heading">
+            <h1>FAST</h1>
+            <h2>Food<br>Delivery</h2>
+        </div>
+
+        <p class="description">
+            We are passionate about serving quality fast food made
+            with the <br>finest ingredients. Whether it's burgers, fries, or
+            wraps – we<br> have something for everyone.
+        </p>
+
+        <div class="buttons">
+            <button class="order-btn">Order</button>
+            <button class="details-btn">Details</button>
+            
+        </div>
+
+        <p class="food-text">
+            Craving soft, fluffy, and crispy Boori? Order now and enjoy it with delicious side dishes<br> like potato masala, chana curry, or kurma. Perfect for breakfast, lunch, or dinner.
+        </p>
+
+        <div class="combo">
+            👨‍🍳 Choose Your Combo:<br>
+            Boori with Aloo Masala – ₹60<br>
+            Boori with Chana Curry – ₹70<br>
+            Boori Family Pack (10 pcs + Kurma) – ₹120
+
+            <img src="./8438af2447dcbc91f5aacb4134862c5f6250d2c2.png">
+        </div>
+
+    </div>
+
+    <div class="food-image">
+        <img src="./7a92bd46492f75e6d31e2bf58658a57a3345eed9 (1).png" alt="Boori">
+    </div>
+
+</section>
+<div class="restaurants">
+
+    <!-- Card 1 -->
+    <div class="restaurant-card">
+        <img src="./8b17dc250ec3da743b3412073a29768ca9b64fa0.png" alt="Kalan Recipe">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 170/-</span>
+                <span>⭐ 4.3</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 250/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Kalan Recipe- Kerala Kalan recipe-Onam Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Card 2 -->
+    <div class="restaurant-card">
+        <img src="./3747674405fe2e231989431a403bc19509a5f620.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Card 3 -->
+    <div class="restaurant-card">
+        <img src="./c6166e0e7e210f70382faa2295101f5acecea1fa.png" alt="Poori">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 110/-</span>
+                <span>⭐ 4.3</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 160/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Puri Recipe-Special dish Tamilnadu Special</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Card 4 -->
+    <div class="restaurant-card">
+        <img src="./3e00fe794110e0bb6ef2c99d9d0f3a4d6379bf7b.png" alt="Barotta">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 170/-</span>
+                <span>⭐ 4.3</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 250/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Barotta Recipe-Kerala Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Card 5 -->
+    <div class="restaurant-card">
+        <img src="./cafb70042b92811662c07c95ccc1313651655110.png" alt="Variety Sweets">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 390/-</span>
+                <span>⭐ 4.7</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 450/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Variety sweets-Special Offer</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Card 6 -->
+    <div class="restaurant-card">
+        <img src="./a6b80a52aa1603bf1a2e5178882860114307be8a (1).png" alt="Variety Sweets">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 290/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 400/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Variety sweets-Special Offer</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Card 7 -->
+    <div class="restaurant-card">
+        <img src="./f3dacae1cfadcc63693adc9c4dc57101f2673703.png" alt="Tandoori Roti">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 120/-</span>
+                <span>⭐ 3.3</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 160/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Tandoori roti-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Card 8 -->
+    <div class="restaurant-card">
+        <img src="./7fedb7b9f80b63593eb7287ae7b60708713f7150.png" alt="Pineapple Cake">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 470/-</span>
+                <span>⭐ 3.7</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 650/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Pineapple Buttercream cake</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+     <!-- card 9 -->
+      <div class="restaurant-card">
+        <img src="./ba3777a39858ab3cf511d0f8abd9f94cafc8c969.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- card 10 -->
+     <div class="restaurant-card">
+        <img src="./8b17dc250ec3da743b3412073a29768ca9b64fa0.png" alt="Kalan Recipe">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 170/-</span>
+                <span>⭐ 4.3</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 250/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Kalan Recipe- Kerala Kalan recipe-Onam Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- card 11 -->
+     <div class="restaurant-card">
+        <img src="./601aac0cd2cda6e46497266328b7bbde908e3cd4.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- card 12 -->
+     <div class="restaurant-card">
+        <img src="./d8ead69e1d45147c8dbba78c8316841dcbb2f598.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Big Offer Card -->
+<div class="offer-card">
+
+    <div class="offer-image">
+        <img src="./Screenshot 2026-10-15 021954.png" alt="Special Offer">
+    </div>
+
+    <div class="offer-buttons">
+        <button class="order-now">Order Now</button>
+        <button class="add-cart">Add To Cart</button>
+    </div>
+
+</div>
+ <!-- card 9 -->
+ <div class="restaurants">
+   <div class="restaurant-card">
+        <img src="./ba3777a39858ab3cf511d0f8abd9f94cafc8c969.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- card 10 -->
+     <div class="restaurant-card">
+        <img src="./8b17dc250ec3da743b3412073a29768ca9b64fa0.png" alt="Kalan Recipe">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 170/-</span>
+                <span>⭐ 4.3</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 250/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Kalan Recipe- Kerala Kalan recipe-Onam Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- card 11 -->
+     <div class="restaurant-card">
+        <img src="./601aac0cd2cda6e46497266328b7bbde908e3cd4.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- card 12 -->
+     <div class="restaurant-card">
+        <img src="./d8ead69e1d45147c8dbba78c8316841dcbb2f598.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+     <!-- card 9 -->
+      <div class="restaurant-card">
+        <img src="./ba3777a39858ab3cf511d0f8abd9f94cafc8c969.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- card 10 -->
+     <div class="restaurant-card">
+        <img src="./8b17dc250ec3da743b3412073a29768ca9b64fa0.png" alt="Kalan Recipe">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 170/-</span>
+                <span>⭐ 4.3</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 250/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Kalan Recipe- Kerala Kalan recipe-Onam Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- card 11 -->
+     <div class="restaurant-card">
+        <img src="./601aac0cd2cda6e46497266328b7bbde908e3cd4.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <!-- card 12 -->
+     <div class="restaurant-card">
+        <img src="./d8ead69e1d45147c8dbba78c8316841dcbb2f598.png" alt="Chapathi">
+
+        <div class="details">
+            <div class="info-row">
+                <span>₹ 130/-</span>
+                <span>⭐ 4.9</span>
+            </div>
+
+            <div class="info-row">
+                <span>₹ 200/-</span>
+            </div>
+
+            <div class="title-row">
+                <h3>Chapathi Recipe-Special dish</h3>
+            </div>
+
+            <div class="card-buttons">
+                <button class="order-btn-card">Order now</button>
+                <button class="cart-btn-card">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="button">
+      <a href="page3.html"><button class="vector"> Next Page -> </button></a>
+    </div> 
+</div>
+<footer class="footer-1">
+ <div class="footer-box company-1">
+        <h2>Anvitha Kitchens</h2>
+
+        <br>
+        <h4>About Anvitha Kitchens</h4>
+        <br>
+        <p>
+            Who We Are<br>
+            blog<br>
+            Work With Us<br>
+            Investor Relations<br>
+            Report Fraud<br>
+            Press Kit<br>
+            contact us
+        </p>
+    </div>
+    <div class="footer-box company-1">
+        <h4>Zomaverse</h4>
+         <br>
+        <p>
+About Anvitha Kitchens<br>
+Blinkit<br>
+District<br>
+Feeding India<br>
+Hyperpure<br>
+Anvitha Live<br>
+Anvithaland<br>
+Weather Union
+
+        </p>
+    </div>
+    <div class="footer-box company-1">
+         <h4>For Restaurants</h4>
+         <br>
+         <p>
+            Partner With Us<br>
+            Website For You
+         </p>
+    </div>
+    <div class="footer-box company-1">
+        <h4>Learn More</h4>
+        <br>
+        <p>
+            Privacy<br>
+            Security<br>
+            Terms
+        </p>
+
+    </div>
+    <div class="button-2">
+       
+    <select class="hii">
+       
+        <option>IN India</option>
+        
+    </select>
+        <select class="hii">
+         
+            <option>🌐 English</option>
+         
+        </select>
+        
+        <h4>SOCIAL LINKS</h4>
+       <div class="social">
+    <a href="#" >
+        <i class="fa-brands fa-youtube"></i>
+    </a>
+
+    <a href="#" >
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="#" >
+        <i class="fa-brands fa-telegram"></i>
+    </a>
+
+    <a href="#" >
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>  
+        
+    <a href="#">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+ </div>
+     <div class="store">
+       <img src="./Screenshot 2026-10-15 023707.png" >
+        <img src="./Screenshot 2026-10-15 023728.png">
+    </div>
+    </div>
+   
+
+</footer>
+</body>
+</html>
